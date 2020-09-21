@@ -26,3 +26,8 @@ case 5:
     Do: Receive production A4 80 GSM on 2oth September with rimps per carton 5, carton received:1, bonus units:0
     Validate:  In stock A4 80 GSM will be 65 on 21st Septermber.
 
+Case 6:
+    Do: Receive a product A4 80 GSM with Rims per carton: 5, Cartons received: 5, Bonus Units: 5, Date: 21st September, 2020.
+    Validate: In stock A4 80 GSM will be 25, in daily summary for 21st September Stock end will be 30.
+
+
