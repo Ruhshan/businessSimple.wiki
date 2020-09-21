@@ -31,3 +31,12 @@ Case 6:
     Validate: In stock A4 80 GSM will be 25, in daily summary for 21st September Stock end will be 30.
 
 
+Case 7:
+    Precondition: Execute 6
+    Do: Receive a product A4 80 GSM on 14th Semptember 2020, with rimps per carton: 5, carton received: 2, bonus units: 10.
+    Validate: In stock A4 80 GSM will be 50 on 21st September.
+
+Case 8:
+    Precondition: Execute 6, 7
+    Do: Update receive product for A4 80 GSM on 14th september 2020, set bonus unit: 5
+    Validate: In stock A4 80 GSM will be 45 on 21st September  
