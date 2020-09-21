@@ -1,5 +1,7 @@
 Test Cases:
 
+#Receive
+
 Case 1:
     Do: Receive a product A4 80 GSM with Rims per carton: 5, Cartons received: 5, Bonus Units: 0, Date: 21st September, 2020.
     Validate: In stock A4 80 GSM will be 25, in daily summary for 21st September Stock end will be 25.
