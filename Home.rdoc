@@ -10,7 +10,9 @@ Case 2:
     Validate: In stock A4 80 GSM will be 35 on 21st September.
 
 Case 3:
-    Do:   
+    Pre condition: Execute case 1 and 2
+    Do: Receive a product A4 80 GSM on 20th Semptember 2020 with rims per carton 5 and carton received: 5, bonus units: 0.
+    Validate: In stock A4 80 GSM will be 60 on 21st September.       
   
 
 
