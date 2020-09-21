@@ -13,6 +13,14 @@ Case 3:
     Pre condition: Execute case 1 and 2
     Do: Receive a product A4 80 GSM on 20th Semptember 2020 with rims per carton 5 and carton received: 5, bonus units: 0.
     Validate: In stock A4 80 GSM will be 60 on 21st September.       
-  
 
+Case 4:
+    Precondition : Execute 1 2 3
+    Do: Update receive product for A4 80 GSM on 20 th september with rims per carton 5, and carton received: 2 , bonus units: 0
+    Validate: In stock A4 80 GSM will be 45 on 21st Septermber.
+
+case 5:
+    Precondition: Execute 1 2 3
+    Do: Receive production A4 80 GSM on 2oth September with rimps per carton 5, carton received:1, bonus units:0
+    Validate:  In stock A4 80 GSM will be 65 on 21st Septermber.
 
